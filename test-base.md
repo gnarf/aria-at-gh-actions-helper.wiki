@@ -48,11 +48,11 @@
 
 ### Run Logs
 
-* [Run #0](https://github.com/gnarf/aria-at-gh-actions-helper/actions/runs/14500743243)
-* [Run #1](https://github.com/gnarf/aria-at-gh-actions-helper/actions/runs/14500743284)
-* [Run #2](https://github.com/gnarf/aria-at-gh-actions-helper/actions/runs/14500743242)
-* [Run #3](https://github.com/gnarf/aria-at-gh-actions-helper/actions/runs/14500841559)
-* [Run #4](https://github.com/gnarf/aria-at-gh-actions-helper/actions/runs/14500842007)
+* [Run #0](https://github.com/gnarf/aria-at-gh-actions-helper/actions/runs/14500743243) - 12m0s
+* [Run #1](https://github.com/gnarf/aria-at-gh-actions-helper/actions/runs/14500743284) - 6m2s
+* [Run #2](https://github.com/gnarf/aria-at-gh-actions-helper/actions/runs/14500743242) - 6m0s
+* [Run #3](https://github.com/gnarf/aria-at-gh-actions-helper/actions/runs/14500841559) - 6m5s
+* [Run #4](https://github.com/gnarf/aria-at-gh-actions-helper/actions/runs/14500842007) - 11m55s
 
 ### Test Number: 3
 
@@ -412,11 +412,11 @@ Response 1:
 
 ### Run Logs
 
-* [Run #0](https://github.com/gnarf/aria-at-gh-actions-helper/actions/runs/14500743270)
-* [Run #1](https://github.com/gnarf/aria-at-gh-actions-helper/actions/runs/14500743255)
-* [Run #2](https://github.com/gnarf/aria-at-gh-actions-helper/actions/runs/14500743265)
-* [Run #3](https://github.com/gnarf/aria-at-gh-actions-helper/actions/runs/14500743248)
-* [Run #4](https://github.com/gnarf/aria-at-gh-actions-helper/actions/runs/14500743261)
+* [Run #0](https://github.com/gnarf/aria-at-gh-actions-helper/actions/runs/14500743270) - 11m56s
+* [Run #1](https://github.com/gnarf/aria-at-gh-actions-helper/actions/runs/14500743255) - 6m2s
+* [Run #2](https://github.com/gnarf/aria-at-gh-actions-helper/actions/runs/14500743265) - 11m57s
+* [Run #3](https://github.com/gnarf/aria-at-gh-actions-helper/actions/runs/14500743248) - 6m0s
+* [Run #4](https://github.com/gnarf/aria-at-gh-actions-helper/actions/runs/14500743261) - 6m0s
 
 ### Test Number: 3
 
@@ -791,11 +791,11 @@ Response 1:
 
 ### Run Logs
 
-* [Run #0](https://github.com/gnarf/aria-at-gh-actions-helper/actions/runs/14500943056)
-* [Run #1](https://github.com/gnarf/aria-at-gh-actions-helper/actions/runs/14500943310)
-* [Run #2](https://github.com/gnarf/aria-at-gh-actions-helper/actions/runs/14501002705)
-* [Run #3](https://github.com/gnarf/aria-at-gh-actions-helper/actions/runs/14501043368)
-* [Run #4](https://github.com/gnarf/aria-at-gh-actions-helper/actions/runs/14501104528)
+* [Run #0](https://github.com/gnarf/aria-at-gh-actions-helper/actions/runs/14500943056) - 15m34s
+* [Run #1](https://github.com/gnarf/aria-at-gh-actions-helper/actions/runs/14500943310) - 19m11s
+* [Run #2](https://github.com/gnarf/aria-at-gh-actions-helper/actions/runs/14501002705) - 15m41s
+* [Run #3](https://github.com/gnarf/aria-at-gh-actions-helper/actions/runs/14501043368) - 9m53s - 1 retries
+* [Run #4](https://github.com/gnarf/aria-at-gh-actions-helper/actions/runs/14501104528) - 15m39s
 
 ### Test Number: 1
 
@@ -1143,11 +1143,11 @@ Response 2:
 
 ### Run Logs
 
-* [Run #0](https://github.com/gnarf/aria-at-gh-actions-helper/actions/runs/14500841994)
-* [Run #1](https://github.com/gnarf/aria-at-gh-actions-helper/actions/runs/14500842256)
-* [Run #2](https://github.com/gnarf/aria-at-gh-actions-helper/actions/runs/14500842316)
-* [Run #3](https://github.com/gnarf/aria-at-gh-actions-helper/actions/runs/14500942484)
-* [Run #4](https://github.com/gnarf/aria-at-gh-actions-helper/actions/runs/14500942730)
+* [Run #0](https://github.com/gnarf/aria-at-gh-actions-helper/actions/runs/14500841994) - 9m39s
+* [Run #1](https://github.com/gnarf/aria-at-gh-actions-helper/actions/runs/14500842256) - 15m36s
+* [Run #2](https://github.com/gnarf/aria-at-gh-actions-helper/actions/runs/14500842316) - 17m5s - 1 retries
+* [Run #3](https://github.com/gnarf/aria-at-gh-actions-helper/actions/runs/14500942484) - 9m39s
+* [Run #4](https://github.com/gnarf/aria-at-gh-actions-helper/actions/runs/14500942730) - 11m42s
 
 ### Test Number: 1
 
